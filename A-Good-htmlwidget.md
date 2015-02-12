@@ -17,4 +17,5 @@ Please provide methods and parameters for all the behaviors that you would like 
 3. htmlwidgets profusely attribute and praise the team that developed the underlying Javascript library.  Also, htmlwidget authors do not impose on the JS library author or community to help them with their widget or overcome their JS ignorance.  These JS libraries were not designed with widgets in mind nor should they be, so the widget author should be responsible for figuring out ways to hack these into this unique situation.  However, extensive testing in different environments can help reveal issues and bugs with the JS libraries.  Reporting these nicely, thoroughly, and reproducibly in JS can be a very helpful way to give back to the JS community.  Even better, htmlwidget authors can improve, extend, or enhance the behavior, interactivity, etc. of a Javascript library and be a really good citizen of the open source world.
  
 4. htmlwidget authors look for an existing htmlwidget wrapper of the library in question and seek to collaborate before developing their own.
-Of course, feel free to break all of these.  Please go make some widgets.
+
+Of course, feel free to break all of these.  Please go make some widgets or go make one better.
