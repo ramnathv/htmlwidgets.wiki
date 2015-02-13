@@ -1,7 +1,7 @@
 ### Checklist For A Good htmlwidget
 Please note these are my opinions and not necessarily those of the htmlwidget team.  Over the last couple months, I have developed some strong opinions on what makes a good htmlwidget, and thought they might be worth sharing as a short checklist (there are of course exceptions).
 
-1. htmlwidgets are designed to be R packages, so what makes a good package also makes a good htmlwidget.  Things like filling in all the blanks, thoroughly documenting,  offering examples, and itergreatness (iterate to greatness) all help distinguish your widget.  Here are some resources by far more qualified people than me.<br/>
+1. htmlwidgets are designed to be R packages, so what makes a good package also makes a good htmlwidget.  Things like filling in all the blanks with thorough **documentation**,  multiple **examples**, and thoughtful **error checking** all help distinguish your widget.  Here are some resources by far more qualified people than me.<br/>
 Hadley Wickham http://r-pkgs.had.co.nz/<br/>
 Hilary Parker http://hilaryparker.com/2014/04/29/writing-an-r-package-from-scratch/<br/>
 Jeff Leek https://github.com/jtleek/rpackages<br/>
