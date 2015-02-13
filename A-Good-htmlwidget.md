@@ -2,9 +2,9 @@
 Please note these are my opinions and not necessarily those of the htmlwidget team.  Over the last couple months, I have developed some strong opinions on what makes a good htmlwidget, and thought they might be worth sharing as a short checklist (there are of course exceptions).
 
 1. htmlwidgets are designed to be R packages, so what makes a good package also makes a good htmlwidget.  Things like filling in all the blanks, thoroughly documenting,  offering examples, and itergreatness (iterate to greatness) all help distinguish your widget.  Here are some resources by far more qualified people than me.<br/>
-Hadley Wickham http://r-pkgs.had.co.nz/
-Hilary Parker http://hilaryparker.com/2014/04/29/writing-an-r-package-from-scratch/
-Jeff Leek https://github.com/jtleek/rpackages
+Hadley Wickham http://r-pkgs.had.co.nz/<br/>
+Hilary Parker http://hilaryparker.com/2014/04/29/writing-an-r-package-from-scratch/<br/>
+Jeff Leek https://github.com/jtleek/rpackages<br/>
 
 2. htmlwidgets should work in all contexts.  This means that htmlwidgets will work in the most basic R console, in RStudio viewer (unless too big), in the browser, in Shiny as output, in R markdown, and be composable or work smoothly with other widgets and tags from htmltools.  Yes, this requires a little extra work and testing, but a robust and consistent experience will make your htmlwidget user very happy and let your widget shine all over.
 
